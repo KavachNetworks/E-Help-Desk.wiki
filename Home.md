@@ -10,9 +10,9 @@ The current facilities/services of campus such as requesting documents, certific
 
 ## Proposed System
 
-Reduces manual work to be done.
-Paperwork is reduced.
-Time is saved.
-Less error.
-Less manpower needed.
-E-helpdesk will allow students to easily request for different services via this online portal.
+* Reduces manual work to be done.
+* Paperwork is reduced.
+* Time is saved.
+* Less error.
+* Less manpower needed.
+* E-helpdesk will allow students to easily request for different services via this online portal.
